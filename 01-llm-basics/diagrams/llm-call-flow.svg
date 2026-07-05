@@ -1,0 +1,35 @@
+<svg viewBox="0 0 820 320" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBack" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#0891b2"/>
+    </marker>
+  </defs>
+  <rect width="820" height="320" fill="#f8fafc"/>
+  <text x="410" y="36" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">A single LLM call: text in, text out</text>
+
+  <rect x="30" y="120" width="180" height="92" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="120" y="160" text-anchor="middle" font-size="16" font-weight="600" fill="#0c4a6e">Your Python</text>
+  <text x="120" y="182" text-anchor="middle" font-size="16" font-weight="600" fill="#0c4a6e">script</text>
+
+  <rect x="320" y="120" width="180" height="92" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="410" y="160" text-anchor="middle" font-size="16" font-weight="600" fill="#4c1d95">LLM API</text>
+  <text x="410" y="182" text-anchor="middle" font-size="16" font-weight="600" fill="#4c1d95">(OpenAI)</text>
+
+  <rect x="610" y="120" width="180" height="92" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="700" y="172" text-anchor="middle" font-size="16" font-weight="600" fill="#14532d">The model</text>
+
+  <line x1="210" y1="150" x2="318" y2="150" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="264" y="140" text-anchor="middle" font-size="12" fill="#334155">messages + key</text>
+  <line x1="500" y1="150" x2="608" y2="150" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="554" y="140" text-anchor="middle" font-size="12" fill="#334155">run model</text>
+
+  <line x1="610" y1="186" x2="502" y2="186" stroke="#0891b2" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowBack)"/>
+  <text x="556" y="206" text-anchor="middle" font-size="12" fill="#0891b2">output</text>
+  <line x1="320" y1="186" x2="212" y2="186" stroke="#0891b2" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowBack)"/>
+  <text x="266" y="206" text-anchor="middle" font-size="12" fill="#0891b2">reply + usage</text>
+
+  <text x="410" y="272" text-anchor="middle" font-size="13" fill="#64748b">Everything later — tools, RAG, agents — is still this same request / response underneath.</text>
+</svg>

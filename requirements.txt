@@ -1,0 +1,8 @@
+# Core dependencies for the tutorial.
+# This file grows as later modules introduce new tools; each module's README
+# notes anything extra it needs.
+
+# Phase 1
+openai>=1.0.0          # the LLM SDK (we target OpenAI; concepts are universal)
+python-dotenv>=1.0.0   # loads your API key from the .env file
+tiktoken>=0.7.0        # count tokens locally, before making a call

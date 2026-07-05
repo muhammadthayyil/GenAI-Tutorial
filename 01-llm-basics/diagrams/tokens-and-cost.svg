@@ -1,0 +1,25 @@
+<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="820" height="340" fill="#f8fafc"/>
+  <text x="410" y="38" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Everything is measured in tokens</text>
+  <text x="410" y="64" text-anchor="middle" font-size="13" fill="#64748b">A token ≈ 4 characters ≈ ¾ of a word.  "tokenization" → ["token", "ization"] = 2 tokens</text>
+
+  <rect x="70" y="118" width="300" height="122" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="220" y="158" text-anchor="middle" font-size="17" font-weight="700" fill="#0c4a6e">Prompt tokens</text>
+  <text x="220" y="184" text-anchor="middle" font-size="14" fill="#0c4a6e">everything you send IN</text>
+  <text x="220" y="212" text-anchor="middle" font-size="12" fill="#0369a1">system + history + your message</text>
+
+  <line x1="380" y1="180" x2="448" y2="180" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="460" y="118" width="290" height="122" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="605" y="158" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">Completion tokens</text>
+  <text x="605" y="184" text-anchor="middle" font-size="14" fill="#14532d">everything it generates OUT</text>
+  <text x="605" y="212" text-anchor="middle" font-size="12" fill="#15803d">usually priced higher</text>
+
+  <text x="410" y="288" text-anchor="middle" font-size="13" fill="#334155">cost = prompt_tokens × input_price  +  completion_tokens × output_price</text>
+  <text x="410" y="313" text-anchor="middle" font-size="12" fill="#94a3b8">Estimate before with tiktoken; read the real counts from response.usage.</text>
+</svg>

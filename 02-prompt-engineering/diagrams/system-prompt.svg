@@ -1,0 +1,34 @@
+<svg viewBox="0 0 880 380" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="880" height="380" fill="#f8fafc"/>
+  <text x="440" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">The system prompt steers HOW the model answers</text>
+  <text x="440" y="58" text-anchor="middle" font-size="13" fill="#64748b">Same user question — “Explain recursion.” — three system prompts, three different replies.</text>
+
+  <rect x="40" y="92" width="330" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="56" y="116" font-size="13" font-weight="700" fill="#4c1d95">system:</text>
+  <text x="56" y="136" font-size="13" fill="#4c1d95">“You are a helpful assistant.”</text>
+  <line x1="372" y1="120" x2="498" y2="120" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="502" y="92" width="338" height="56" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="518" y="125" font-size="13" fill="#334155">Neutral, standard explanation.</text>
+
+  <rect x="40" y="164" width="330" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="56" y="188" font-size="13" font-weight="700" fill="#4c1d95">system:</text>
+  <text x="56" y="208" font-size="13" fill="#4c1d95">“Explain to a curious 8-year-old.”</text>
+  <line x1="372" y1="192" x2="498" y2="192" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="502" y="164" width="338" height="56" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="518" y="197" font-size="13" fill="#334155">Simple words, a friendly analogy.</text>
+
+  <rect x="40" y="236" width="330" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="56" y="260" font-size="13" font-weight="700" fill="#4c1d95">system:</text>
+  <text x="56" y="280" font-size="13" fill="#4c1d95">“Answer in exactly three bullets.”</text>
+  <line x1="372" y1="264" x2="498" y2="264" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="502" y="236" width="338" height="56" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="518" y="258" font-size="13" fill="#334155">• point one</text>
+  <text x="518" y="278" font-size="13" fill="#334155">• point two   • point three</text>
+
+  <text x="440" y="332" text-anchor="middle" font-size="13" fill="#334155">Set persona, tone, rules, and output format ONCE in the system prompt — it shapes the whole chat.</text>
+</svg>
